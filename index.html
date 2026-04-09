@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moonbeam Unbonding Tracker</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Moonbeam Unbonding Tracker</h1>
+    <p class="subtitle">Check pending unbonding requests for your delegator address.</p>
+
+    <div class="controls">
+      <label for="network">Network</label>
+      <select id="network">
+        <option value="moonbeam">Moonbeam (GLMR)</option>
+        <option value="moonriver">Moonriver (MOVR)</option>
+      </select>
+
+      <label for="address">Delegator Address</label>
+      <div class="input-row">
+        <input
+          id="address"
+          type="text"
+          placeholder="Enter delegator address (0x...)"
+          spellcheck="false"
+          autocomplete="off"
+          autocapitalize="off"
+        />
+        <button id="submit" type="button">Check</button>
+      </div>
+    </div>
+
+    <section id="results" class="results" aria-live="polite">
+      <p class="placeholder">Enter an address to check unbonding status.</p>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
